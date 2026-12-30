@@ -1,0 +1,57 @@
+name: ayodhya-backend
+
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: ayodhya-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ayodhya
+      POSTGRES_DB: ayodhya
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?run "npm run setup" first}
+    ports:
+      - "127.0.0.1:5470:5432"
+    command: ["postgres", "-c", "shared_buffers=64MB", "-c", "max_connections=60"]
+    mem_limit: 384m
+    volumes:
+      - ayodhya_db_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ayodhya -d ayodhya"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  # Only with `docker compose --profile app up`: the server itself in a container.
+  api:
+    profiles: ["app"]
+    build: .
+    container_name: ayodhya-api
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      # A container run from this file is "staging" unless told otherwise: stand-ins work (sign-in codes
+      # are printed in its log) and payments use test keys. A real server sets API_ENV=production.
+      NODE_ENV: ${API_ENV:-staging}
+      DATABASE_URL: postgres://ayodhya:${DB_PASSWORD}@db:5432/ayodhya
+      HOST: 0.0.0.0
+      PORT: "8300"
+      DATA_DIR: /data
+    ports:
+      - "127.0.0.1:8300:8300"
+    init: true
+    mem_limit: 512m
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    stop_grace_period: 20s
+    logging:
+      driver: json-file
+      options: { max-size: "10m", max-file: "3" }
+    volumes:
+      - ayodhya_files:/data
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  ayodhya_db_data:
+  ayodhya_files:

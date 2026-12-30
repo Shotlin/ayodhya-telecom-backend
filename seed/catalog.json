@@ -1,0 +1,2529 @@
+{
+ "store": {
+  "name": "Ayodhya Telecom",
+  "city": "Ayodhya",
+  "eta": 30,
+  "freeDeliveryAbove": 0,
+  "milestones": [
+   {
+    "at": 999,
+    "off": 50
+   },
+   {
+    "at": 2999,
+    "off": 150
+   },
+   {
+    "at": 9999,
+    "off": 500
+   }
+  ],
+  "support": {
+   "phone": "+91 00000 00000",
+   "hours": "9 am – 11 pm"
+  }
+ },
+ "modules": [
+  {
+   "id": "mobile",
+   "name": "Mobile",
+   "icon": "ic_mobile",
+   "title": "Mobiles",
+   "blurb": "hung fresh today",
+   "subs": [
+    "All",
+    "5G",
+    "Budget",
+    "Camera",
+    "Gaming",
+    "Foldable",
+    "Compact"
+   ]
+  },
+  {
+   "id": "parts",
+   "name": "Mobile Parts",
+   "icon": "ic_parts",
+   "title": "Parts Lab",
+   "blurb": "every part, mapped",
+   "subs": [
+    "All",
+    "Display",
+    "Battery",
+    "Camera",
+    "Charging",
+    "Body",
+    "Tools"
+   ]
+  },
+  {
+   "id": "accessories",
+   "name": "Accessories",
+   "icon": "ic_acc",
+   "title": "Accessories",
+   "blurb": "pick from the pegboard",
+   "subs": [
+    "All",
+    "Audio",
+    "Chargers",
+    "Cables",
+    "Cases",
+    "Power",
+    "Wearables",
+    "Car",
+    "Creator"
+   ]
+  },
+  {
+   "id": "electronics",
+   "name": "Electronics",
+   "icon": "ic_elec",
+   "title": "Electronics",
+   "blurb": "on the big stage",
+   "subs": [
+    "All",
+    "Headphones",
+    "Speakers",
+    "Tablets",
+    "Laptops",
+    "Smart home",
+    "Gaming",
+    "Cameras",
+    "Computer"
+   ]
+  }
+ ],
+ "brands": [
+  {
+   "id": "saket",
+   "n": "Saket",
+   "c": "#0E1A4A",
+   "bg": "#FFD21F",
+   "img": "phone_blue"
+  },
+  {
+   "id": "nova",
+   "n": "NOVA",
+   "c": "#fff",
+   "bg": "#13307F",
+   "img": "phone_black"
+  },
+  {
+   "id": "pulse",
+   "n": "Pulse",
+   "c": "#fff",
+   "bg": "#FF5A4E",
+   "img": "el_headphones"
+  },
+  {
+   "id": "volt",
+   "n": "VOLT",
+   "c": "#0E1A4A",
+   "bg": "#DDF5EC",
+   "img": "acc_charger"
+  },
+  {
+   "id": "orbit",
+   "n": "Orbit",
+   "c": "#fff",
+   "bg": "#1FB58F",
+   "img": "el_homespeaker"
+  },
+  {
+   "id": "slate",
+   "n": "Slate",
+   "c": "#fff",
+   "bg": "#2B2F3D",
+   "img": "el_laptop"
+  },
+  {
+   "id": "fixit",
+   "n": "FixIt",
+   "c": "#0E1A4A",
+   "bg": "#F3E6C3",
+   "img": "part_toolkit"
+  }
+ ],
+ "products": [
+  {
+   "id": "m1",
+   "cat": "mobile",
+   "sub": "5G",
+   "name": "Saket One 5G",
+   "img": "phone_blue",
+   "brand": "saket",
+   "rating": "4.5",
+   "reviews": 502,
+   "tags": [
+    "new",
+    "top"
+   ],
+   "spec": "8 GB · 128 GB · 50 MP",
+   "vibe": [
+    "Camera",
+    "Flagship"
+   ],
+   "bg": "#DDE6FF",
+   "score": [
+    88,
+    82,
+    90,
+    76
+   ],
+   "offers": [
+    {
+     "id": "m1-c",
+     "node": "n5",
+     "price": 24249,
+     "mrp": 29999,
+     "stock": 0,
+     "eta": 30
+    },
+    {
+     "id": "m1-a",
+     "node": "n1",
+     "price": 24999,
+     "mrp": 29999,
+     "stock": 26,
+     "eta": 30
+    },
+    {
+     "id": "m1-b",
+     "node": "n4",
+     "price": 25499,
+     "mrp": 29999,
+     "stock": 6,
+     "eta": 45
+    }
+   ]
+  },
+  {
+   "id": "m2",
+   "cat": "mobile",
+   "sub": "Camera",
+   "name": "Nova Pro 5G",
+   "img": "phone_black",
+   "brand": "nova",
+   "rating": "4.4",
+   "reviews": 2066,
+   "tags": [
+    "new",
+    "top",
+    "auction"
+   ],
+   "spec": "12 GB · 256 GB · 200 MP",
+   "vibe": [
+    "Camera",
+    "Flagship"
+   ],
+   "bg": "#E4E4EC",
+   "score": [
+    94,
+    86,
+    88,
+    90
+   ],
+   "offers": [
+    {
+     "id": "m2-a",
+     "node": "n1",
+     "price": 34999,
+     "mrp": 41999,
+     "stock": 16,
+     "eta": 30
+    }
+   ]
+  },
+  {
+   "id": "m3",
+   "cat": "mobile",
+   "sub": "Budget",
+   "name": "Coral Lite 5G",
+   "img": "phone_red",
+   "brand": "saket",
+   "rating": "4.8",
+   "reviews": 2398,
+   "tags": [
+    "clearance"
+   ],
+   "spec": "6 GB · 128 GB · 6000 mAh",
+   "vibe": [
+    "Budget",
+    "Battery"
+   ],
+   "bg": "#FFE1DC",
+   "score": [
+    74,
+    92,
+    70,
+    68
+   ],
+   "offers": [
+    {
+     "id": "m3-a",
+     "node": "n1",
+     "price": 14999,
+     "mrp": 17999,
+     "stock": 9,
+     "eta": 30
+    },
+    {
+     "id": "m3-b",
+     "node": "n4",
+     "price": 15299,
+     "mrp": 17999,
+     "stock": 8,
+     "eta": 45
+    }
+   ]
+  },
+  {
+   "id": "m4",
+   "cat": "mobile",
+   "sub": "5G",
+   "name": "Pearl Air 5G",
+   "img": "phone_white",
+   "brand": "nova",
+   "rating": "4.3",
+   "reviews": 3165,
+   "tags": [
+    "new",
+    "deal"
+   ],
+   "spec": "8 GB · 256 GB · 7.2 mm",
+   "vibe": [
+    "Compact",
+    "Camera"
+   ],
+   "bg": "#F3F0E8",
+   "score": [
+    80,
+    80,
+    84,
+    72
+   ],
+   "offers": [
+    {
+     "id": "m4-c",
+     "node": "n5",
+     "price": 19399,
+     "mrp": 23999,
+     "stock": 0,
+     "eta": 30
+    },
+    {
+     "id": "m4-a",
+     "node": "n1",
+     "price": 19999,
+     "mrp": 23999,
+     "stock": 22,
+     "eta": 30
+    }
+   ]
+  },
+  {
+   "id": "m5",
+   "cat": "mobile",
+   "sub": "Foldable",
+   "name": "Fold Flex",
+   "img": "phone_fold",
+   "brand": "nova",
+   "rating": "4.1",
+   "reviews": 2034,
+   "tags": [
+    "top"
+   ],
+   "spec": "12 GB · 512 GB · Dual screen",
+   "vibe": [
+    "Flagship"
+   ],
+   "bg": "#E2E4EA",
+   "score": [
+    96,
+    78,
+    92,
+    94
+   ],
+   "offers": [
+    {
+     "id": "m5-a",
+     "node": "n1",
+     "price": 89999,
+     "mrp": 104999,
+     "stock": 32,
+     "eta": 30
+    },
+    {
+     "id": "m5-b",
+     "node": "n4",
+     "price": 91799,
+     "mrp": 104999,
+     "stock": 10,
+     "eta": 45
+    }
+   ]
+  },
+  {
+   "id": "m6",
+   "cat": "mobile",
+   "sub": "Budget",
+   "name": "Mint Go",
+   "img": "phone_mint",
+   "brand": "saket",
+   "rating": "4.6",
+   "reviews": 672,
+   "tags": [
+    "clearance"
+   ],
+   "spec": "4 GB · 64 GB · 5000 mAh",
+   "vibe": [
+    "Budget",
+    "Battery"
+   ],
+   "bg": "#DDF5EC",
+   "score": [
+    62,
+    90,
+    60,
+    58
+   ],
+   "offers": [
+    {
+     "id": "m6-a",
+     "node": "n1",
+     "price": 9999,
+     "mrp": 12499,
+     "stock": 15,
+     "eta": 30
+    }
+   ]
+  },
+  {
+   "id": "m7",
+   "cat": "mobile",
+   "sub": "Gaming",
+   "name": "Turbo GT 5G",
+   "img": "phone_gaming",
+   "brand": "pulse",
+   "rating": "4.4",
+   "reviews": 745,
+   "tags": [
+    "top",
+    "new"
+   ],
+   "spec": "12 GB · 256 GB · 144 Hz",
+   "vibe": [
+    "Gaming",
+    "Battery"
+   ],
+   "bg": "#FFE6D2",
+   "score": [
+    86,
+    88,
+    80,
+    98
+   ],
+   "offers": [
+    {
+     "id": "m7-c",
+     "node": "n5",
+     "price": 29099,
+     "mrp": 35999,
+     "stock": 0,
+     "eta": 30
+    },
+    {
+     "id": "m7-a",
+     "node": "n1",
+     "price": 29999,
+     "mrp": 35999,
+     "stock": 28,
+     "eta": 30
+    },
+    {
+     "id": "m7-b",
+     "node": "n4",
+     "price": 30599,
+     "mrp": 35999,
+     "stock": 12,
+     "eta": 45
+    }
+   ]
+  },
+  {
+   "id": "m8",
+   "cat": "mobile",
+   "sub": "Compact",
+   "name": "Sunny Mini",
+   "img": "phone_yellow",
+   "brand": "saket",
+   "rating": "4.8",
+   "reviews": 3920,
+   "tags": [
+    "clearance"
+   ],
+   "spec": "6 GB · 128 GB · 6.1\"",
+   "vibe": [
+    "Compact",
+    "Budget"
+   ],
+   "bg": "#FFF1B8",
+   "score": [
+    70,
+    78,
+    72,
+    66
+   ],
+   "offers": [
+    {
+     "id": "m8-a",
+     "node": "n1",
+     "price": 12999,
+     "mrp": 15999,
+     "stock": 8,
+     "eta": 30
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "cat": "parts",
+   "sub": "Display",
+   "name": "OLED Display Assembly",
+   "img": "part_display",
+   "brand": "fixit",
+   "rating": "4.4",
+   "reviews": 3863,
+   "tags": [],
+   "pn": "AT-DSP-6.7-OLED",
+   "fits": [
+    "Saket One 5G",
+    "Nova Pro 5G",
+    "Pearl Air 5G"
+   ],
+   "layer": "display",
+   "offers": [
+    {
+     "id": "p1-a",
+     "node": "n2",
+     "price": 3499,
+     "mrp": 4999,
+     "stock": 11,
+     "eta": 30
+    },
+    {
+     "id": "p1-b",
+     "node": "n4",
+     "price": 3569,
+     "mrp": 4999,
+     "stock": 14,
+     "eta": 45
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "cat": "parts",
+   "sub": "Battery",
+   "name": "5000 mAh Battery",
+   "img": "part_battery",
+   "brand": "fixit",
+   "rating": "4.4",
+   "reviews": 2241,
+   "tags": [],
+   "pn": "AT-BAT-5000",
+   "fits": [
+    "Saket One 5G",
+    "Coral Lite 5G",
+    "Mint Go",
+    "Turbo GT 5G"
+   ],
+   "layer": "batt",
+   "offers": [
+    {
+     "id": "p2-c",
+     "node": "n5",
+     "price": 1259,
+     "mrp": 1799,
+     "stock": 0,
+     "eta": 30
+    },
+    {
+     "id": "p2-a",
+     "node": "n2",
+     "price": 1299,
+     "mrp": 1799,
+     "stock": 14,
+     "eta": 30
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "cat": "parts",
+   "sub": "Charging",
+   "name": "USB-C Charging Port Flex",
+   "img": "part_port",
+   "brand": "fixit",
+   "rating": "4.3",
+   "reviews": 722,
+   "tags": [
+    "u999"
+   ],
+   "pn": "AT-CHG-USBC-02",
+   "fits": [
+    "Saket One 5G",
+    "Coral Lite 5G",
+    "Sunny Mini",
+    "Pearl Air 5G"
+   ],
+   "layer": "port",
+   "offers": [
+    {
+     "id": "p3-a",
+     "node": "n2",
+     "price": 449,
+     "mrp": 699,
+     "stock": 33,
+     "eta": 30
+    },
+    {
+     "id": "p3-b",
+     "node": "n4",
+     "price": 469,
+     "mrp": 699,
+     "stock": 7,
+     "eta": 45
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "cat": "parts",
+   "sub": "Camera",
+   "name": "50 MP Rear Camera Module",
+   "img": "part_camera",
+   "brand": "fixit",
+   "rating": "4.4",
+   "reviews": 970,
+   "tags": [],
+   "pn": "AT-CAM-50MP-R",
+   "fits": [
+    "Saket One 5G",
+    "Pearl Air 5G"
+   ],
+   "layer": "cam",
+   "offers": [
+    {
+     "id": "p4-a",
+     "node": "n2",
+     "price": 2199,
+     "mrp": 2999,
+     "stock": 45,
+     "eta": 30
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "cat": "parts",
+   "sub": "Body",
+   "name": "Back Glass Panel",
+   "img": "part_back",
+   "brand": "fixit",
+   "rating": "4.3",
+   "reviews": 654,
+   "tags": [
+    "u999"
+   ],
+   "pn": "AT-BDY-GLS-BL",
+   "fits": [
+    "Saket One 5G",
+    "Nova Pro 5G"
+   ],
+   "layer": "back",
+   "offers": [
+    {
+     "id": "p5-c",
+     "node": "n5",
+     "price": 679,
+     "mrp": 999,
+     "stock": 0,
+     "eta": 30
+    },
+    {
+     "id": "p5-a",
+     "node": "n2",
+     "price": 699,
+     "mrp": 999,
+     "stock": 28,
+     "eta": 30
+    },
+    {
+     "id": "p5-b",
+     "node": "n4",
+     "price": 719,
+     "mrp": 999,
+     "stock": 9,
+     "eta": 45
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "cat": "parts",
+   "sub": "Body",
+   "name": "Loudspeaker Module",
+   "img": "part_speaker",
+   "brand": "fixit",
+   "rating": "4.3",
+   "reviews": 1440,
+   "tags": [
+    "u999"
+   ],
+   "pn": "AT-SPK-LOUD-01",
+   "fits": [
+    "Coral Lite 5G",
+    "Mint Go",
+    "Sunny Mini",
+    "Turbo GT 5G"
+   ],
+   "layer": "board",
+   "offers": [
+    {
+     "id": "p6-a",
+     "node": "n2",
+     "price": 399,
+     "mrp": 599,
+     "stock": 37,
+     "eta": 30
+    }
+   ]
+  },
+  {
+   "id": "p7",
+   "cat": "parts",
+   "sub": "Tools",
+   "name": "Pro Repair Toolkit 24-in-1",
+   "img": "part_toolkit",
+   "brand": "fixit",
+   "rating": "4.8",
+   "reviews": 995,
+   "tags": [
+    "u999"
+   ],
+   "pn": "AT-TLS-24IN1",
+   "fits": [
+    "All phones"
+   ],
+   "layer": "frame",
+   "offers": [
+    {
+     "id": "p7-a",
+     "node": "n2",
+     "price": 899,
+     "mrp": 1299,
+     "stock": 9,
+     "eta": 30
+    },
+    {
+     "id": "p7-b",
+     "node": "n4",
+     "price": 919,
+     "mrp": 1299,
+     "stock": 11,
+     "eta": 45
+    }
+   ]
+  },
+  {
+   "id": "p8",
+   "cat": "parts",
+   "sub": "Display",
+   "name": "Tempered Glass 9H",
+   "img": "part_glass",
+   "brand": "fixit",
+   "rating": "4.4",
+   "reviews": 984,
+   "tags": [
+    "u999"
+   ],
+   "pn": "AT-DSP-TG-9H",
+   "fits": [
+    "Saket One 5G",
+    "Nova Pro 5G",
+    "Coral Lite 5G",
+    "Pearl Air 5G",
+    "Mint Go"
+   ],
+   "layer": "display",
+   "offers": [
+    {
+     "id": "p8-c",
+     "node": "n5",
+     "price": 189,
+     "mrp": 399,
+     "stock": 0,
+     "eta": 30
+    },
+    {
+     "id": "p8-a",
+     "node": "n2",
+     "price": 199,
+     "mrp": 399,
+     "stock": 41,
+     "eta": 30
+    }
+   ]
+  },
+  {
+   "id": "a1",
+   "cat": "accessories",
+   "sub": "Audio",
+   "name": "Wireless Earbuds Pro",
+   "img": "acc_earbuds",
+   "brand": "pulse",
+   "rating": "4.4",
+   "reviews": 3076,
+   "tags": [
+    "new",
+    "top",
+    "deal"
+   ],
+   "offers": [
+    {
+     "id": "a1-a",
+     "node": "n1",
+     "price": 1299,
+     "mrp": 2499,
+     "stock": 30,
+     "eta": 30
+    },
+    {
+     "id": "a1-b",
+     "node": "n4",
+     "price": 1329,
+     "mrp": 2499,
+     "stock": 13,
+     "eta": 45
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "cat": "accessories",
+   "sub": "Chargers",
+   "name": "65W GaN Fast Charger",
+   "img": "acc_charger",
+   "brand": "volt",
+   "rating": "4.1",
+   "reviews": 935,
+   "tags": [
+    "u999",
+    "new"
+   ],
+   "offers": [
+    {
+     "id": "a2-a",
+     "node": "n1",
+     "price": 699,
+     "mrp": 1199,
+     "stock": 32,
+     "eta": 30
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "cat": "accessories",
+   "sub": "Cables",
+   "name": "Braided USB-C Cable 1.5 m",
+   "img": "acc_cable",
+   "brand": "volt",
+   "rating": "4.1",
+   "reviews": 231,
+   "tags": [
+    "u999"
+   ],
+   "offers": [
+    {
+     "id": "a3-c",
+     "node": "n5",
+     "price": 289,
+     "mrp": 499,
+     "stock": 0,
+     "eta": 30
+    },
+    {
+     "id": "a3-a",
+     "node": "n1",
+     "price": 299,
+     "mrp": 499,
+     "stock": 24,
+     "eta": 30
+    },
+    {
+     "id": "a3-b",
+     "node": "n4",
+     "price": 319,
+     "mrp": 499,
+     "stock": 6,
+     "eta": 45
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "cat": "accessories",
+   "sub": "Cases",
+   "name": "Silicone Case · Coral",
+   "img": "acc_case",
+   "brand": "saket",
+   "rating": "4.6",
+   "reviews": 2628,
+   "tags": [
+    "u999",
+    "clearance"
+   ],
+   "offers": [
+    {
+     "id": "a4-a",
+     "node": "n1",
+     "price": 399,
+     "mrp": 699,
+     "stock": 22,
+     "eta": 30
+    }
+   ]
+  },
+  {
+   "id": "a5",
+   "cat": "accessories",
+   "sub": "Power",
+   "name": "10000 mAh Slim Power Bank",
+   "img": "acc_powerbank",
+   "brand": "volt",
+   "rating": "4.3",
+   "reviews": 1793,
+   "tags": [],
+   "offers": [
+    {
+     "id": "a5-a",
+     "node": "n1",
+     "price": 1499,
+     "mrp": 1999,
+     "stock": 44,
+     "eta": 30
+    },
+    {
+     "id": "a5-b",
+     "node": "n4",
+     "price": 1529,
+     "mrp": 1999,
+     "stock": 8,
+     "eta": 45
+    }
+   ]
+  },
+  {
+   "id": "a6",
+   "cat": "accessories",
+   "sub": "Chargers",
+   "name": "Magnetic Wireless Puck",
+   "img": "acc_wireless",
+   "brand": "volt",
+   "rating": "4.4",
+   "reviews": 3394,
+   "tags": [
+    "u999"
+   ],
+   "offers": [
+    {
+     "id": "a6-c",
+     "node": "n5",
+     "price": 969,
+     "mrp": 1599,
+     "stock": 0,
+     "eta": 30
+    },
+    {
+     "id": "a6-a",
+     "node": "n1",
+     "price": 999,
+     "mrp": 1599,
+     "stock": 26,
+     "eta": 30
+    }
+   ]
+  },
+  {
+   "id": "a7",
+   "cat": "accessories",
+   "sub": "Car",
+   "name": "Car Vent Mount",
+   "img": "acc_mount",
+   "brand": "saket",
+   "rating": "4.4",
+   "reviews": 1096,
+   "tags": [
+    "u999"
+   ],
+   "offers": [
+    {
+     "id": "a7-a",
+     "node": "n1",
+     "price": 549,
+     "mrp": 899,
+     "stock": 24,
+     "eta": 30
+    },
+    {
+     "id": "a7-b",
+     "node": "n4",
+     "price": 569,
+     "mrp": 899,
+     "stock": 10,
+     "eta": 45
+    }
+   ]
+  },
+  {
+   "id": "a8",
+   "cat": "accessories",
+   "sub": "Wearables",
+   "name": "Smartwatch Active",
+   "img": "acc_watch",
+   "brand": "pulse",
+   "rating": "4.7",
+   "reviews": 567,
+   "tags": [
+    "top",
+    "new"
+   ],
+   "offers": [
+    {
+     "id": "a8-a",
+     "node": "n1",
+     "price": 2499,
+     "mrp": 3999,
+     "stock": 15,
+     "eta": 30
+    }
+   ]
+  },
+  {
+   "id": "e1",
+   "cat": "electronics",
+   "sub": "Headphones",
+   "name": "Studio ANC Headphones",
+   "img": "el_headphones",
+   "brand": "pulse",
+   "rating": "4.7",
+   "reviews": 3474,
+   "tags": [
+    "top",
+    "new"
+   ],
+   "score": [
+    92,
+    80,
+    86,
+    78
+   ],
+   "offers": [
+    {
+     "id": "e1-c",
+     "node": "n5",
+     "price": 2909,
+     "mrp": 5999,
+     "stock": 0,
+     "eta": 30
+    },
+    {
+     "id": "e1-a",
+     "node": "n3",
+     "price": 2999,
+     "mrp": 5999,
+     "stock": 17,
+     "eta": 30
+    },
+    {
+     "id": "e1-b",
+     "node": "n4",
+     "price": 3059,
+     "mrp": 5999,
+     "stock": 12,
+     "eta": 45
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "cat": "electronics",
+   "sub": "Speakers",
+   "name": "Boom Cylinder Speaker",
+   "img": "el_speaker",
+   "brand": "pulse",
+   "rating": "4.8",
+   "reviews": 3482,
+   "tags": [
+    "clearance"
+   ],
+   "score": [
+    84,
+    90,
+    76,
+    70
+   ],
+   "offers": [
+    {
+     "id": "e2-a",
+     "node": "n3",
+     "price": 1999,
+     "mrp": 3499,
+     "stock": 45,
+     "eta": 30
+    }
+   ]
+  },
+  {
+   "id": "e3",
+   "cat": "electronics",
+   "sub": "Tablets",
+   "name": "Canvas Tab 11\"",
+   "img": "el_tablet",
+   "brand": "slate",
+   "rating": "4.6",
+   "reviews": 2258,
+   "tags": [
+    "new"
+   ],
+   "score": [
+    86,
+    82,
+    90,
+    80
+   ],
+   "offers": [
+    {
+     "id": "e3-a",
+     "node": "n3",
+     "price": 15999,
+     "mrp": 19999,
+     "stock": 36,
+     "eta": 30
+    },
+    {
+     "id": "e3-b",
+     "node": "n4",
+     "price": 16319,
+     "mrp": 19999,
+     "stock": 14,
+     "eta": 45
+    }
+   ]
+  },
+  {
+   "id": "e4",
+   "cat": "electronics",
+   "sub": "Laptops",
+   "name": "Slate Book 14",
+   "img": "el_laptop",
+   "brand": "slate",
+   "rating": "4.3",
+   "reviews": 1470,
+   "tags": [
+    "new",
+    "top"
+   ],
+   "score": [
+    90,
+    76,
+    92,
+    88
+   ],
+   "offers": [
+    {
+     "id": "e4-c",
+     "node": "n5",
+     "price": 43649,
+     "mrp": 54999,
+     "stock": 0,
+     "eta": 30
+    },
+    {
+     "id": "e4-a",
+     "node": "n3",
+     "price": 44999,
+     "mrp": 54999,
+     "stock": 7,
+     "eta": 30
+    }
+   ]
+  },
+  {
+   "id": "e5",
+   "cat": "electronics",
+   "sub": "Smart home",
+   "name": "Orb Smart Speaker",
+   "img": "el_homespeaker",
+   "brand": "orbit",
+   "rating": "4.4",
+   "reviews": 2784,
+   "tags": [],
+   "score": [
+    80,
+    86,
+    74,
+    72
+   ],
+   "offers": [
+    {
+     "id": "e5-a",
+     "node": "n3",
+     "price": 3499,
+     "mrp": 4999,
+     "stock": 15,
+     "eta": 30
+    },
+    {
+     "id": "e5-b",
+     "node": "n4",
+     "price": 3569,
+     "mrp": 4999,
+     "stock": 7,
+     "eta": 45
+    }
+   ]
+  },
+  {
+   "id": "e6",
+   "cat": "electronics",
+   "sub": "Headphones",
+   "name": "Sunbeam Neckband",
+   "img": "el_neckband",
+   "brand": "pulse",
+   "rating": "4.2",
+   "reviews": 3866,
+   "tags": [
+    "u999"
+   ],
+   "score": [
+    72,
+    94,
+    70,
+    66
+   ],
+   "offers": [
+    {
+     "id": "e6-a",
+     "node": "n3",
+     "price": 999,
+     "mrp": 1799,
+     "stock": 35,
+     "eta": 30
+    }
+   ]
+  },
+  {
+   "id": "e7",
+   "cat": "electronics",
+   "sub": "Cameras",
+   "name": "Trail Action Cam 4K",
+   "img": "el_actioncam",
+   "brand": "orbit",
+   "rating": "4.3",
+   "reviews": 2383,
+   "tags": [
+    "deal"
+   ],
+   "score": [
+    88,
+    78,
+    84,
+    82
+   ],
+   "offers": [
+    {
+     "id": "e7-c",
+     "node": "n5",
+     "price": 6789,
+     "mrp": 9999,
+     "stock": 0,
+     "eta": 30
+    },
+    {
+     "id": "e7-a",
+     "node": "n3",
+     "price": 6999,
+     "mrp": 9999,
+     "stock": 6,
+     "eta": 30
+    },
+    {
+     "id": "e7-b",
+     "node": "n4",
+     "price": 7139,
+     "mrp": 9999,
+     "stock": 9,
+     "eta": 45
+    }
+   ]
+  },
+  {
+   "id": "e8",
+   "cat": "electronics",
+   "sub": "Gaming",
+   "name": "Pulse Wireless Controller",
+   "img": "el_controller",
+   "brand": "pulse",
+   "rating": "4.1",
+   "reviews": 4002,
+   "tags": [
+    "clearance"
+   ],
+   "score": [
+    82,
+    84,
+    80,
+    92
+   ],
+   "offers": [
+    {
+     "id": "e8-a",
+     "node": "n3",
+     "price": 2499,
+     "mrp": 3499,
+     "stock": 24,
+     "eta": 30
+    }
+   ]
+  },
+  {
+   "id": "m9",
+   "cat": "mobile",
+   "sub": "5G",
+   "name": "Titan Ultra 5G",
+   "img": "phone_titan",
+   "brand": "nova",
+   "rating": "4.8",
+   "reviews": 2390,
+   "tags": [
+    "new",
+    "top"
+   ],
+   "spec": "16 GB · 512 GB · 200 MP",
+   "vibe": [
+    "Flagship",
+    "Camera"
+   ],
+   "bg": "#E6E4DE",
+   "score": [
+    98,
+    84,
+    94,
+    92
+   ],
+   "offers": [
+    {
+     "id": "m9-a",
+     "node": "n1",
+     "price": 69999,
+     "mrp": 79999,
+     "stock": 24,
+     "eta": 30
+    },
+    {
+     "id": "m9-b",
+     "node": "n4",
+     "price": 71399,
+     "mrp": 79999,
+     "stock": 11,
+     "eta": 45
+    }
+   ]
+  },
+  {
+   "id": "m10",
+   "cat": "mobile",
+   "sub": "Camera",
+   "name": "Lilac Slim 5G",
+   "img": "phone_lilac",
+   "brand": "saket",
+   "rating": "4.1",
+   "reviews": 3213,
+   "tags": [
+    "new",
+    "deal"
+   ],
+   "spec": "8 GB · 128 GB · 64 MP",
+   "vibe": [
+    "Camera",
+    "Compact"
+   ],
+   "bg": "#EEE6FF",
+   "score": [
+    82,
+    80,
+    86,
+    70
+   ],
+   "offers": [
+    {
+     "id": "m10-c",
+     "node": "n5",
+     "price": 17459,
+     "mrp": 21999,
+     "stock": 0,
+     "eta": 30
+    },
+    {
+     "id": "m10-a",
+     "node": "n1",
+     "price": 17999,
+     "mrp": 21999,
+     "stock": 25,
+     "eta": 30
+    }
+   ]
+  },
+  {
+   "id": "m11",
+   "cat": "mobile",
+   "sub": "Budget",
+   "name": "Forest Neo",
+   "img": "phone_forest",
+   "brand": "saket",
+   "rating": "4.2",
+   "reviews": 138,
+   "tags": [
+    "clearance"
+   ],
+   "spec": "6 GB · 128 GB · 6000 mAh",
+   "vibe": [
+    "Budget",
+    "Battery"
+   ],
+   "bg": "#DDF0E2",
+   "score": [
+    70,
+    94,
+    68,
+    64
+   ],
+   "offers": [
+    {
+     "id": "m11-a",
+     "node": "n1",
+     "price": 11999,
+     "mrp": 14999,
+     "stock": 42,
+     "eta": 30
+    },
+    {
+     "id": "m11-b",
+     "node": "n4",
+     "price": 12239,
+     "mrp": 14999,
+     "stock": 13,
+     "eta": 45
+    }
+   ]
+  },
+  {
+   "id": "m12",
+   "cat": "mobile",
+   "sub": "Foldable",
+   "name": "Flip Mini",
+   "img": "phone_flip",
+   "brand": "nova",
+   "rating": "4.6",
+   "reviews": 2831,
+   "tags": [
+    "new",
+    "top"
+   ],
+   "spec": "8 GB · 256 GB · Flip cover screen",
+   "vibe": [
+    "Compact",
+    "Flagship"
+   ],
+   "bg": "#F6EEDB",
+   "score": [
+    90,
+    76,
+    88,
+    80
+   ],
+   "offers": [
+    {
+     "id": "m12-a",
+     "node": "n1",
+     "price": 54999,
+     "mrp": 64999,
+     "stock": 12,
+     "eta": 30
+    }
+   ]
+  },
+  {
+   "id": "a9",
+   "cat": "accessories",
+   "sub": "Audio",
+   "name": "Type-C Wired Earphones",
+   "img": "acc_wired",
+   "brand": "pulse",
+   "rating": "4.8",
+   "reviews": 959,
+   "tags": [
+    "u999"
+   ],
+   "offers": [
+    {
+     "id": "a9-c",
+     "node": "n5",
+     "price": 339,
+     "mrp": 699,
+     "stock": 0,
+     "eta": 30
+    },
+    {
+     "id": "a9-a",
+     "node": "n1",
+     "price": 349,
+     "mrp": 699,
+     "stock": 32,
+     "eta": 30
+    },
+    {
+     "id": "a9-b",
+     "node": "n4",
+     "price": 369,
+     "mrp": 699,
+     "stock": 6,
+     "eta": 45
+    }
+   ]
+  },
+  {
+   "id": "a10",
+   "cat": "accessories",
+   "sub": "Creator",
+   "name": "Selfie Stick Tripod",
+   "img": "acc_tripod",
+   "brand": "saket",
+   "rating": "4.2",
+   "reviews": 190,
+   "tags": [
+    "u999",
+    "deal"
+   ],
+   "offers": [
+    {
+     "id": "a10-a",
+     "node": "n1",
+     "price": 799,
+     "mrp": 1499,
+     "stock": 39,
+     "eta": 30
+    }
+   ]
+  },
+  {
+   "id": "a11",
+   "cat": "accessories",
+   "sub": "Creator",
+   "name": "Desk Ring Light 10\"",
+   "img": "acc_ringlight",
+   "brand": "saket",
+   "rating": "4.0",
+   "reviews": 2188,
+   "tags": [
+    "new"
+   ],
+   "offers": [
+    {
+     "id": "a11-a",
+     "node": "n1",
+     "price": 1199,
+     "mrp": 1999,
+     "stock": 9,
+     "eta": 30
+    },
+    {
+     "id": "a11-b",
+     "node": "n4",
+     "price": 1219,
+     "mrp": 1999,
+     "stock": 8,
+     "eta": 45
+    }
+   ]
+  },
+  {
+   "id": "a12",
+   "cat": "accessories",
+   "sub": "Cases",
+   "name": "Clear Bumper Case",
+   "img": "acc_clearcase",
+   "brand": "saket",
+   "rating": "4.8",
+   "reviews": 622,
+   "tags": [
+    "u999"
+   ],
+   "offers": [
+    {
+     "id": "a12-c",
+     "node": "n5",
+     "price": 289,
+     "mrp": 599,
+     "stock": 0,
+     "eta": 30
+    },
+    {
+     "id": "a12-a",
+     "node": "n1",
+     "price": 299,
+     "mrp": 599,
+     "stock": 39,
+     "eta": 30
+    }
+   ]
+  },
+  {
+   "id": "e9",
+   "cat": "electronics",
+   "sub": "Speakers",
+   "name": "Cinema Soundbar 2.1",
+   "img": "el_soundbar",
+   "brand": "orbit",
+   "rating": "4.0",
+   "reviews": 1158,
+   "tags": [
+    "deal",
+    "top"
+   ],
+   "score": [
+    90,
+    78,
+    82,
+    84
+   ],
+   "offers": [
+    {
+     "id": "e9-a",
+     "node": "n3",
+     "price": 7999,
+     "mrp": 12999,
+     "stock": 26,
+     "eta": 30
+    },
+    {
+     "id": "e9-b",
+     "node": "n4",
+     "price": 8159,
+     "mrp": 12999,
+     "stock": 10,
+     "eta": 45
+    }
+   ]
+  },
+  {
+   "id": "e10",
+   "cat": "electronics",
+   "sub": "Gaming",
+   "name": "Raptor Gaming Headset",
+   "img": "el_gamehs",
+   "brand": "pulse",
+   "rating": "4.1",
+   "reviews": 1463,
+   "tags": [
+    "new"
+   ],
+   "score": [
+    86,
+    82,
+    80,
+    94
+   ],
+   "offers": [
+    {
+     "id": "e10-a",
+     "node": "n3",
+     "price": 2299,
+     "mrp": 3999,
+     "stock": 26,
+     "eta": 30
+    }
+   ]
+  },
+  {
+   "id": "e11",
+   "cat": "electronics",
+   "sub": "Smart home",
+   "name": "Glow Smart Bulb",
+   "img": "el_bulb",
+   "brand": "orbit",
+   "rating": "4.3",
+   "reviews": 3202,
+   "tags": [
+    "u999",
+    "clearance"
+   ],
+   "score": [
+    74,
+    96,
+    70,
+    60
+   ],
+   "offers": [
+    {
+     "id": "e11-c",
+     "node": "n5",
+     "price": 489,
+     "mrp": 999,
+     "stock": 0,
+     "eta": 30
+    },
+    {
+     "id": "e11-a",
+     "node": "n3",
+     "price": 499,
+     "mrp": 999,
+     "stock": 15,
+     "eta": 30
+    },
+    {
+     "id": "e11-b",
+     "node": "n4",
+     "price": 519,
+     "mrp": 999,
+     "stock": 12,
+     "eta": 45
+    }
+   ]
+  },
+  {
+   "id": "e12",
+   "cat": "electronics",
+   "sub": "Cameras",
+   "name": "Snap Instant Camera",
+   "img": "el_instacam",
+   "brand": "orbit",
+   "rating": "4.1",
+   "reviews": 44,
+   "tags": [
+    "new"
+   ],
+   "score": [
+    84,
+    80,
+    78,
+    76
+   ],
+   "offers": [
+    {
+     "id": "e12-a",
+     "node": "n3",
+     "price": 4999,
+     "mrp": 6999,
+     "stock": 11,
+     "eta": 30
+    }
+   ]
+  },
+  {
+   "id": "e13",
+   "cat": "electronics",
+   "sub": "Computer",
+   "name": "Click Mechanical Keyboard",
+   "img": "el_keyboard",
+   "brand": "slate",
+   "rating": "4.1",
+   "reviews": 1654,
+   "tags": [
+    "top"
+   ],
+   "score": [
+    88,
+    84,
+    82,
+    90
+   ],
+   "offers": [
+    {
+     "id": "e13-a",
+     "node": "n3",
+     "price": 3299,
+     "mrp": 4999,
+     "stock": 31,
+     "eta": 30
+    },
+    {
+     "id": "e13-b",
+     "node": "n4",
+     "price": 3369,
+     "mrp": 4999,
+     "stock": 14,
+     "eta": 45
+    }
+   ]
+  },
+  {
+   "id": "e14",
+   "cat": "electronics",
+   "sub": "Computer",
+   "name": "Glide Wireless Mouse",
+   "img": "el_mouse",
+   "brand": "slate",
+   "rating": "4.4",
+   "reviews": 1699,
+   "tags": [
+    "u999"
+   ],
+   "score": [
+    80,
+    92,
+    78,
+    84
+   ],
+   "offers": [
+    {
+     "id": "e14-c",
+     "node": "n5",
+     "price": 869,
+     "mrp": 1499,
+     "stock": 0,
+     "eta": 30
+    },
+    {
+     "id": "e14-a",
+     "node": "n3",
+     "price": 899,
+     "mrp": 1499,
+     "stock": 10,
+     "eta": 30
+    }
+   ]
+  },
+  {
+   "id": "e15",
+   "cat": "electronics",
+   "sub": "Computer",
+   "name": "Clear 2K Webcam",
+   "img": "el_webcam",
+   "brand": "slate",
+   "rating": "4.7",
+   "reviews": 1846,
+   "tags": [
+    "clearance"
+   ],
+   "score": [
+    82,
+    86,
+    80,
+    74
+   ],
+   "offers": [
+    {
+     "id": "e15-a",
+     "node": "n3",
+     "price": 1999,
+     "mrp": 2999,
+     "stock": 6,
+     "eta": 30
+    },
+    {
+     "id": "e15-b",
+     "node": "n4",
+     "price": 2039,
+     "mrp": 2999,
+     "stock": 7,
+     "eta": 45
+    }
+   ]
+  },
+  {
+   "id": "e16",
+   "cat": "electronics",
+   "sub": "Gaming",
+   "name": "Vista VR Headset",
+   "img": "el_vr",
+   "brand": "nova",
+   "rating": "4.3",
+   "reviews": 3761,
+   "tags": [
+    "new",
+    "top"
+   ],
+   "score": [
+    92,
+    74,
+    86,
+    96
+   ],
+   "offers": [
+    {
+     "id": "e16-a",
+     "node": "n3",
+     "price": 14999,
+     "mrp": 19999,
+     "stock": 36,
+     "eta": 30
+    }
+   ]
+  }
+ ],
+ "bankOffers": [
+  {
+   "k": "UPI",
+   "t": "Flat ₹50 cashback",
+   "d": "On UPI orders above ₹1,999",
+   "c": "#0E1A4A",
+   "b": "#FFD21F",
+   "ic": "zap"
+  },
+  {
+   "k": "Credit cards",
+   "t": "10% instant off",
+   "d": "Up to ₹1,500 on phones",
+   "c": "#fff",
+   "b": "#13307F",
+   "ic": "tag"
+  },
+  {
+   "k": "Debit cards",
+   "t": "5% instant off",
+   "d": "Up to ₹750 · min ₹4,999",
+   "c": "#fff",
+   "b": "#1FB58F",
+   "ic": "shield"
+  },
+  {
+   "k": "Ayodhya Wallet",
+   "t": "+5% extra value",
+   "d": "When you top up ₹2,000+",
+   "c": "#0E1A4A",
+   "b": "#FFD9D5",
+   "ic": "wallet"
+  },
+  {
+   "k": "Ayodhya Coins",
+   "t": "2% back as coins",
+   "d": "On every single order",
+   "c": "#0E1A4A",
+   "b": "#EEE6FF",
+   "ic": "gift"
+  }
+ ],
+ "kits": [
+  {
+   "id": "gaming",
+   "n": "Gaming setup",
+   "h": "Level up\nthe setup",
+   "c": "#6A5BFF",
+   "items": [
+    "m7",
+    "e10",
+    "e8",
+    "e16",
+    "a2"
+   ],
+   "save": 12
+  },
+  {
+   "id": "wfh",
+   "n": "Work from home",
+   "h": "Desk that\nworks hard",
+   "c": "#1FB58F",
+   "items": [
+    "e4",
+    "e13",
+    "e14",
+    "e15",
+    "a3"
+   ],
+   "save": 8
+  },
+  {
+   "id": "creator",
+   "n": "Creator kit",
+   "h": "Shoot. Post.\nRepeat.",
+   "c": "#FF5A4E",
+   "items": [
+    "m2",
+    "a10",
+    "a11",
+    "e7",
+    "a5"
+   ],
+   "save": 10
+  },
+  {
+   "id": "travel",
+   "n": "Travel ready",
+   "h": "Pack light,\ncharge right",
+   "c": "#4F7BFF",
+   "items": [
+    "a5",
+    "a1",
+    "a6",
+    "a7",
+    "e6"
+   ],
+   "save": 9
+  }
+ ],
+ "promos": [
+  {
+   "id": "yearend",
+   "t": "Year-End Tech Fest",
+   "k": "new year, new tech",
+   "scene": "festive",
+   "off": "UP TO 70% OFF",
+   "code": "YEAREND",
+   "save": 750,
+   "ends": 277200,
+   "items": [
+    "p1",
+    "p2",
+    "p3",
+    "p4",
+    "p5",
+    "p6",
+    "p7",
+    "p8",
+    "a1",
+    "a2",
+    "a3",
+    "a4",
+    "a5",
+    "a6",
+    "a7",
+    "a8",
+    "e1",
+    "e2",
+    "e5",
+    "e6",
+    "e7",
+    "e8",
+    "a9",
+    "a10",
+    "a11",
+    "a12",
+    "e9",
+    "e10",
+    "e11",
+    "e12",
+    "e13",
+    "e14",
+    "e15",
+    "e16"
+   ]
+  },
+  {
+   "id": "gaming",
+   "t": "Gaming Week",
+   "k": "press start",
+   "scene": "gaming",
+   "off": "FROM ₹899",
+   "code": "GG200",
+   "save": 200,
+   "ends": 345600,
+   "items": [
+    "m7",
+    "e8",
+    "e10",
+    "e16"
+   ]
+  },
+  {
+   "id": "audio",
+   "t": "Audio Carnival",
+   "k": "turn it up",
+   "scene": "beats",
+   "off": "UP TO 60% OFF",
+   "code": "LOUD150",
+   "save": 150,
+   "ends": 180000,
+   "items": [
+    "a1",
+    "e1",
+    "e2",
+    "e6",
+    "a9",
+    "e9"
+   ]
+  },
+  {
+   "id": "parts",
+   "t": "Parts Lab Sale",
+   "k": "fix it yourself",
+   "scene": "blueprint",
+   "off": "UP TO 45% OFF",
+   "code": "FIXIT10",
+   "save": 100,
+   "ends": 432000,
+   "items": [
+    "p1",
+    "p2",
+    "p3",
+    "p4",
+    "p5",
+    "p6",
+    "p7",
+    "p8"
+   ]
+  }
+ ],
+ "tutorials": [
+  {
+   "id": "t1",
+   "t": "Move your data to a new phone",
+   "c": "Setup",
+   "d": "3:40",
+   "img": "phone_blue",
+   "steps": [
+    "Back up the old phone",
+    "Sign in on the new one",
+    "Copy apps & photos",
+    "Check WhatsApp chats"
+   ]
+  },
+  {
+   "id": "t2",
+   "t": "Replace a screen protector",
+   "c": "Care",
+   "d": "2:15",
+   "img": "part_glass",
+   "steps": [
+    "Clean with the wet wipe",
+    "Lift dust with the sticker",
+    "Align with the camera cut-out",
+    "Press out the bubbles"
+   ]
+  },
+  {
+   "id": "t3",
+   "t": "Battery health: what is normal?",
+   "c": "Battery",
+   "d": "4:05",
+   "img": "part_battery",
+   "steps": [
+    "Open battery settings",
+    "Read the health %",
+    "When to replace",
+    "Book a battery swap"
+   ]
+  },
+  {
+   "id": "t4",
+   "t": "Pair earbuds in 10 seconds",
+   "c": "Audio",
+   "d": "1:30",
+   "img": "acc_earbuds",
+   "steps": [
+    "Open the case lid",
+    "Hold the pairing button",
+    "Tap the pop-up",
+    "Set touch controls"
+   ]
+  },
+  {
+   "id": "t5",
+   "t": "Get the best price for your old phone",
+   "c": "Sell",
+   "d": "2:50",
+   "img": "ic_sell",
+   "steps": [
+    "Back up & reset",
+    "Answer the 4 questions honestly",
+    "Keep the box ready",
+    "Get paid at pickup"
+   ]
+  },
+  {
+   "id": "t6",
+   "t": "Fast charging, explained",
+   "c": "Charging",
+   "d": "3:10",
+   "img": "acc_charger",
+   "steps": [
+    "Watts vs. amps",
+    "Match the charger",
+    "Use a good cable",
+    "Avoid heat"
+   ]
+  }
+ ],
+ "repairStages": [
+  "Booked",
+  "Technician assigned",
+  "On the way",
+  "Diagnosing",
+  "Quote approved",
+  "Repairing",
+  "Quality check",
+  "Completed"
+ ],
+ "shop": {
+  "n": "Ayodhya Telecom",
+  "area": "Civil Lines, Ayodhya",
+  "hours": "9 am – 11 pm",
+  "rating": 4.8,
+  "ratings": 12840,
+  "since": 2014,
+  "followers": "48.2k"
+ },
+ "banners": [
+  {
+   "id": "b1",
+   "scene": "launch",
+   "k": "just landed",
+   "h": "Latest mobiles,\nbest prices",
+   "off": "UP TO 40% OFF",
+   "cta": "Shop mobiles",
+   "go": "/c/mobile",
+   "perks": [
+    "1 yr warranty",
+    "QC checked",
+    "30 min"
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": "beats",
+   "k": "sound check",
+   "h": "Audio that\nhits different",
+   "off": "FROM ₹999",
+   "cta": "Explore audio",
+   "go": "/c/electronics/Headphones"
+  },
+  {
+   "id": "b3",
+   "scene": "cash",
+   "k": "cash in 10 minutes",
+   "h": "Sell your\nold phone",
+   "off": "INSTANT ₹",
+   "cta": "Get a quote",
+   "go": "/sell"
+  },
+  {
+   "id": "b4",
+   "scene": "fix",
+   "k": "fixed at your door",
+   "h": "Cracked screen?\nSorted.",
+   "off": "45 MIN FIX",
+   "cta": "Book repair",
+   "go": "/repair"
+  },
+  {
+   "id": "b5",
+   "scene": "festive",
+   "k": "new year, new tech",
+   "h": "Year-End Mega Sale",
+   "off": "UP TO 70% OFF",
+   "cta": "Shop the fest",
+   "go": "/promo/yearend"
+  },
+  {
+   "id": "b6",
+   "scene": "blueprint",
+   "k": "parts lab",
+   "h": "Every part,\nmapped",
+   "off": "UP TO 45% OFF",
+   "cta": "Open the lab",
+   "go": "/promo/parts"
+  }
+ ],
+ "auctions": [
+  {
+   "id": "au1",
+   "pid": "m2",
+   "grade": "Like new · 98% battery",
+   "start": 22000,
+   "bid": 28400,
+   "inc": 500,
+   "bids": 42,
+   "reserve": 31000,
+   "endsIn": 756,
+   "winning": true,
+   "buyNow": 32999,
+   "fee": 99
+  },
+  {
+   "id": "au2",
+   "pid": "m5",
+   "grade": "Open box · sealed accessories",
+   "start": 52000,
+   "bid": 61500,
+   "inc": 1000,
+   "bids": 19,
+   "reserve": 70000,
+   "endsIn": 2820,
+   "winning": false,
+   "buyNow": 82999,
+   "fee": 99
+  },
+  {
+   "id": "au3",
+   "pid": "e4",
+   "grade": "Demo unit · 12 cycles",
+   "start": 25000,
+   "bid": 30200,
+   "inc": 500,
+   "bids": 27,
+   "reserve": 33000,
+   "endsIn": 10920,
+   "winning": false,
+   "buyNow": 0,
+   "fee": 99
+  },
+  {
+   "id": "au4",
+   "pid": "m7",
+   "grade": "Refurbished · grade A",
+   "start": 14000,
+   "bid": 17900,
+   "inc": 250,
+   "bids": 33,
+   "reserve": 19000,
+   "endsIn": 1560,
+   "winning": false,
+   "buyNow": 21499,
+   "fee": 99
+  },
+  {
+   "id": "au5",
+   "pid": "m9",
+   "grade": "Like new · 96% battery",
+   "start": 35000,
+   "bid": 35000,
+   "inc": 1000,
+   "bids": 0,
+   "reserve": 52000,
+   "startsIn": 5400,
+   "endsIn": 3600,
+   "fee": 99,
+   "winning": false
+  },
+  {
+   "id": "au6",
+   "pid": "e1",
+   "grade": "Open box · full warranty",
+   "start": 900,
+   "bid": 900,
+   "inc": 100,
+   "bids": 0,
+   "reserve": 1800,
+   "startsIn": 68400,
+   "endsIn": 7200,
+   "fee": 99,
+   "winning": false
+  },
+  {
+   "id": "au7",
+   "pid": "m4",
+   "grade": "Refurbished · grade A",
+   "start": 9000,
+   "bid": 14250,
+   "inc": 250,
+   "bids": 38,
+   "reserve": 13500,
+   "endsIn": 0,
+   "sold": 14250,
+   "by": "Meher",
+   "winning": false
+  },
+  {
+   "id": "au8",
+   "pid": "a2",
+   "grade": "Demo unit · boxed",
+   "start": 200,
+   "bid": 420,
+   "inc": 20,
+   "bids": 21,
+   "reserve": 350,
+   "endsIn": 0,
+   "sold": 420,
+   "by": "Karan",
+   "winning": false
+  }
+ ],
+ "sellBrands": {
+  "Apple": [
+   "iPhone 15 · 128 GB",
+   "iPhone 14 · 128 GB",
+   "iPhone 13 · 128 GB",
+   "iPhone 12 · 64 GB",
+   "iPhone 11 · 64 GB"
+  ],
+  "Samsung": [
+   "Galaxy S24 · 256 GB",
+   "Galaxy S23 · 256 GB",
+   "Galaxy A55 · 128 GB",
+   "Galaxy A35 · 128 GB",
+   "Galaxy M34 · 128 GB"
+  ],
+  "OnePlus": [
+   "OnePlus 12 · 256 GB",
+   "OnePlus 11 · 128 GB",
+   "Nord 4 · 256 GB",
+   "Nord CE 4 · 128 GB"
+  ],
+  "Xiaomi": [
+   "Xiaomi 14 · 512 GB",
+   "Redmi Note 13 Pro · 256 GB",
+   "Redmi 13 · 128 GB"
+  ],
+  "Vivo": [
+   "X100 · 256 GB",
+   "V30 · 256 GB",
+   "T3 · 128 GB"
+  ],
+  "Oppo": [
+   "Reno 12 · 256 GB",
+   "F27 · 128 GB",
+   "A79 · 128 GB"
+  ],
+  "Realme": [
+   "GT 6 · 256 GB",
+   "Narzo 70 · 128 GB",
+   "12 Pro · 256 GB"
+  ],
+  "Google": [
+   "Pixel 8 · 128 GB",
+   "Pixel 7a · 128 GB"
+  ],
+  "Motorola": [
+   "Edge 50 · 256 GB",
+   "G84 · 256 GB"
+  ]
+ },
+ "baseValue": {
+  "Apple": 52000,
+  "Samsung": 38000,
+  "OnePlus": 30000,
+  "Xiaomi": 24000,
+  "Vivo": 21000,
+  "Oppo": 19000,
+  "Realme": 17000,
+  "Google": 34000,
+  "Motorola": 15000
+ },
+ "repairs": [
+  {
+   "id": "screen",
+   "n": "Cracked screen",
+   "p": 2499,
+   "t": "45 min",
+   "x": 50,
+   "y": 30
+  },
+  {
+   "id": "battery",
+   "n": "Battery drain",
+   "p": 1299,
+   "t": "30 min",
+   "x": 50,
+   "y": 58
+  },
+  {
+   "id": "camera",
+   "n": "Camera blur",
+   "p": 1799,
+   "t": "40 min",
+   "x": 28,
+   "y": 12,
+   "lft": 1
+  },
+  {
+   "id": "port",
+   "n": "Not charging",
+   "p": 649,
+   "t": "25 min",
+   "x": 50,
+   "y": 94
+  },
+  {
+   "id": "speaker",
+   "n": "No sound",
+   "p": 699,
+   "t": "25 min",
+   "x": 72,
+   "y": 92
+  },
+  {
+   "id": "water",
+   "n": "Water damage",
+   "p": 1999,
+   "t": "2 hrs",
+   "x": 30,
+   "y": 76,
+   "lft": 1
+  },
+  {
+   "id": "buttons",
+   "n": "Buttons stuck",
+   "p": 499,
+   "t": "20 min",
+   "x": 96,
+   "y": 26
+  },
+  {
+   "id": "software",
+   "n": "Slow / software",
+   "p": 399,
+   "t": "30 min",
+   "x": 72,
+   "y": 46
+  }
+ ],
+ "coupons": [
+  {
+   "code": "AYODHYA10",
+   "t": "10% off on accessories",
+   "d": "Max ₹300 · min order ₹999",
+   "save": 300
+  },
+  {
+   "code": "FIRST500",
+   "t": "₹500 off your first phone",
+   "d": "On mobiles above ₹9,999",
+   "save": 500
+  },
+  {
+   "code": "COMBO3",
+   "t": "Extra 10% on any 3 accessories",
+   "d": "Auto-applies at 3 items",
+   "save": 0
+  }
+ ],
+ "trust": [
+  {
+   "ic": "ic_qc",
+   "e": "🛡",
+   "t": "Quality checked",
+   "s": "32-point inspection"
+  },
+  {
+   "ic": "ic_warranty",
+   "e": "🎖",
+   "t": "Warranty",
+   "s": "Up to 12 months"
+  },
+  {
+   "ic": "ic_returns",
+   "e": "↩",
+   "t": "7-day returns",
+   "s": "No questions asked"
+  },
+  {
+   "ic": "ic_track",
+   "e": "⚡",
+   "t": "30-min delivery",
+   "s": "Across Ayodhya"
+  }
+ ]
+}
